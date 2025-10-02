@@ -1,0 +1,89 @@
+# ---------------------------
+# Core Python ignores
+# ---------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.env
+.venv
+venv/
+ENV/
+env/
+
+# Build / distribution
+build/
+dist/
+*.egg-info/
+.eggs/
+wheelhouse/
+dataset/
+
+# PyInstaller
+*.spec
+
+# Logs / debug
+*.log
+logs/
+src/logs/
+
+# Coverage / testing
+.coverage
+.coverage.*
+.pytest_cache/
+htmlcov/
+
+# IDE / editor
+.vscode/
+.idea/
+*.code-workspace
+
+# System
+.DS_Store
+Thumbs.db
+
+# Runtime temp & session (Chrome profile, cached sessions)
+temp/
+!temp/.gitkeep
+temp/cache/
+
+# Selenium drivers (if downloaded locally)
+chromedriver*
+geckodriver*
+
+# Data / artifacts
+*.data
+*.db
+*.sqlite
+
+# Assets (allow customizing: comment out if you want to commit)
+*.qrc
+*.ico
+# Images (remove these if you intend to commit screenshots/logos)
+*.jpg
+*.png
+
+# Config variations
+*.ini
+
+# Backup / swap
+*~
+*.swp
+*.swo
+
+# JSON session dumps
+*_session.json
+last_session.json
+
+# Node (future-proof)
+node_modules/
+
+# Keep key project docs
+!README.md
+!requirements.txt
+
+# Optional: ignore dataset if large (uncomment to enable)
+# dataset/
+
+# End of file
